@@ -6,7 +6,7 @@ Welcome to my portifolio
 
 
 🚀 Vision & Purpose
-As an aspiring purpose-driven tech founder, my mission is to build intelligent systems that redefine machine capabilities
+As an aspiring purpose-driven tech student, my mission is to build intelligent systems that redefine machine capabilities
 . This project serves as a technical hub to showcase my skills in web development, version control, and technical documentation for a working student position in the AI sector.
 
 
@@ -93,8 +93,5 @@ Academic Context: This project was developed individually for the B201 Computer 
 
 
 Email: ishimweyasri@gmail.com
-
-
-Location: Berlin, Germany
 
 
